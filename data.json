@@ -1,0 +1,361 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "Uma linguagem de programação de alto nível, interpretada, usada principalmente para desenvolvimento web do lado do cliente.",
+    "data_criacao": "1995-12-04",
+    "link_oficial": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "tags": [
+      "web",
+      "frontend",
+      "scripting"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "Uma linguagem de programação de alto nível, interpretada, de propósito geral, com uma sintaxe limpa e legível.",
+    "data_criacao": "1991-02-20",
+    "link_oficial": "https://www.python.org/",
+    "tags": [
+      "backend",
+      "data science",
+      "machine learning",
+      "scripting"
+    ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Uma linguagem de programação orientada a objetos, baseada em classes, concorrente, segura e de propósito geral.",
+    "data_criacao": "1995-05-23",
+    "link_oficial": "https://www.java.com/",
+    "tags": [
+      "backend",
+      "mobile",
+      "enterprise"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "Uma linguagem de programação moderna, orientada a objetos e de tipo seguro, desenvolvida pela Microsoft.",
+    "data_criacao": "2000",
+    "link_oficial": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+    "tags": [
+      "backend",
+      "game development",
+      "windows"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "data_criacao": "2012-10-01",
+    "link_oficial": "https://www.typescriptlang.org/",
+    "tags": [
+      "web",
+      "frontend",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada e concorrente, desenvolvida pelo Google, ideal para sistemas de backend e microserviços de alta performance.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "sistemas"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação estaticamente tipada que roda na JVM, totalmente interoperável com Java e preferida para desenvolvimento Android moderno.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "jvm",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança de memória, performance e concorrência, frequentemente usada para sistemas de baixo nível.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "baixo nível"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação multiparadigma desenvolvida pela Apple para o ecossistema iOS, macOS, watchOS e tvOS.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descricao": "Linguagem de script de uso geral, amplamente utilizada para desenvolvimento web do lado do servidor, conhecida pela facilidade de uso.",
+    "data_criacao": "1995",
+    "link": "https://www.php.net/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "web development",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca front-end declarativa, eficiente e flexível para a construção de interfaces de usuário baseadas em componentes.",
+    "data_criacao": "2013",
+    "link": "https://react.dev/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "ui",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua sintaxe simples e curva de aprendizado suave.",
+    "data_criacao": "2013",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "web development"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework abrangente mantido pelo Google para construir aplicações web em grande escala, utilizando arquitetura baseada em módulos.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "google",
+      "spa",
+      "web development"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Compilador que converte componentes declarativos em código Vanilla eficiente em tempo de construção, minimizando o trabalho no navegador.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "compilador",
+      "frontend",
+      "web development",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React para produção que permite renderização do lado do servidor (SSR), geração de sites estáticos (SSG) e roteamento avançado.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "ssr",
+      "fullstack"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução open-source e multi-plataforma para executar código do lado do servidor e construir aplicações de rede escaláveis.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Extensão do framework Spring para simplificar o setup e desenvolvimento de aplicações Java standalone, prontas para produção.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microserviços",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "FastAPI",
+    "descricao": "Framework web moderno, rápido e de alto desempenho para construir APIs com tipagem estática, baseado em padrões abertos como OpenAPI.",
+    "data_criacao": "2018",
+    "link": "https://fastapi.tiangolo.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "api",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que permite empacotar uma aplicação e suas dependências em um container leve e portátil para garantir ambientes consistentes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "devops",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de containers open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud native",
+      "infraestrutura",
+      "containerização"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema gerenciador de banco de dados objeto-relacional (ORDBMS) poderoso e de código aberto, conhecido por sua robustez e extensibilidade.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "armazenamento"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, que fornece alta disponibilidade, escalabilidade e flexibilidade de esquema.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Estrutura de dados em memória usada como cache, broker de mensagens e banco de dados, conhecida por sua velocidade ultra-rápida.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "cache",
+      "memória"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de nuvem e serviços por meio de código declarativo.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "infraestrutura",
+      "cloud computing"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da Amazon Web Services (AWS) que executa código em resposta a eventos sem provisionar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "aws",
+      "função"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma distribuída de streaming de eventos que permite publicar, assinar, armazenar e processar fluxos de registros em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook, que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "linguagem de consulta",
+      "backend",
+      "protocolo"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento de software.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "desenvolvimento",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Toolkit de monitoramento e alerta open-source, usado para coletar e processar métricas de sistemas dinâmicos.",
+    "data_criacao": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "monitoramento",
+      "devops",
+      "observabilidade",
+      "métrica"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Framework CSS utilitário que oferece classes de baixo nível para construir designs customizados diretamente em sua marcação.",
+    "data_criacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "framework",
+      "frontend",
+      "css",
+      "estilização",
+      "design"
+    ]
+  }
+]

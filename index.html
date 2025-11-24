@@ -1,0 +1,145 @@
+<!DOCTYPE html> <!-- Informa ao navegador que o documento usa HTML5 -->
+
+<html lang="pt-BR"> <!-- Define o idioma da página -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Aceita acentos e caracteres especiais -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade em celulares -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Importa o arquivo CSS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Otimiza carregamento de fontes -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Otimização adicional -->
+
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" 
+        rel="stylesheet"
+    > <!-- Importa a fonte Quicksand -->
+
+    <title>Base de Conhecimento</title> <!-- Título da aba -->
+</head>
+
+<body>
+    <div id="tsparticles"></div> <!-- Elemento canvas para a animação -->
+
+    <div class="container"> <!-- Contêiner principal -->
+
+        <header> <!-- Cabeçalho -->
+            <h1>Base de Conhecimento</h1> <!-- Título principal -->
+        </header>
+
+        <form class="search-container"> <!-- Área de busca -->
+            <input 
+                type="text" 
+                id="campo-busca" 
+                placeholder="Clique aqui para ver as tecnologias..."
+            > <!-- Campo de busca -->
+
+            <button type="submit" id="botao-busca">Buscar</button> <!-- Botão de busca -->
+        </form>
+
+        <main> <!-- Conteúdo principal -->
+            <section class="card-container">
+                <!-- Cards serão inseridos aqui pelo JavaScript -->
+            </section>
+        </main>
+
+    </div>
+
+    <footer class="footer"> <!-- Rodapé -->
+        <ul class="footer-links"> <!-- Lista de links -->
+
+            <li>
+                <a 
+                    href="https://github.com/tiiagosantos-dev" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+            </li> <!-- Link para GitHub -->
+
+            <li>
+                <a 
+                    href="https://www.linkedin.com/in/tiiagosaanttos/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+            </li> <!-- Link para LinkedIn -->
+
+        </ul>
+    </footer>
+
+    <script src="script.js"></script> <!-- Importa o JavaScript -->
+
+    <!-- Adiciona a biblioteca de partículas -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    
+    <!-- Configura e inicia a animação -->
+    <script>
+        tsParticles.load("tsparticles", {
+            fpsLimit: 60,
+            interactivity: {
+                events: {
+                    onHover: {
+                        enable: true,
+                        mode: "repulse",
+                    },
+                    resize: true,
+                },
+                modes: {
+                    repulse: {
+                        distance: 100,
+                        duration: 0.4,
+                    },
+                },
+            },
+            particles: {
+                color: {
+                    value: "#6d9886",
+                },
+                links: {
+                    color: "#4e4e50",
+                    distance: 150,
+                    enable: true,
+                    opacity: 0.5,
+                    width: 1,
+                },
+                collisions: {
+                    enable: true,
+                },
+                move: {
+                    direction: "none",
+                    enable: true,
+                    outModes: {
+                        default: "bounce",
+                    },
+                    random: false,
+                    speed: 1,
+                    straight: false,
+                },
+                number: {
+                    density: {
+                        enable: true,
+                        area: 800,
+                    },
+                    value: 80,
+                },
+                opacity: {
+                    value: 0.5,
+                },
+                shape: {
+                    type: "circle",
+                },
+                size: {
+                    value: { min: 1, max: 5 },
+                },
+            },
+            detectRetina: true,
+        });
+    </script>
+
+</body>
+</html>

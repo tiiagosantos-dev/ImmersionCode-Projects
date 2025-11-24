@@ -1,0 +1,247 @@
+/* === GERAL & VARIÁVEIS === */
+:root { 
+    --bg-color: #1a1a1d;                  /* Cor de fundo geral */
+    --text-color: #f2f2f2;                /* Cor padrão do texto */
+    --primary-color: #4e4e50;             /* Tom acinzentado para detalhes */
+    --card-bg: #2c2c2f;                   /* Fundo dos cards */
+    --accent-color: #6d9886;              /* Cor de destaque */
+    --accent-color-darker: #5a8a77;       /* Cor de destaque mais escura */
+    --shadow-color: rgba(0,0,0,0.7);      /* Cor das sombras */
+
+    --font-family: "Quicksand", sans-serif; /* Fonte padrão */
+    --border-radius: 10px;                  /* Arredondamento padrão */
+}
+
+/* Remove espaçamentos padrão e ajusta o box-sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Configurações do corpo */
+body {
+    font-family: var(--font-family);      /* Define a fonte */
+    background-color: var(--bg-color);    /* Fundo escuro */
+    color: var(--text-color);             /* Texto claro */
+    display: flex;                        /* Deixa o layout flexível */
+    flex-direction: column;               /* Elementos em coluna */
+    min-height: 100vh;                    /* Altura mínima */
+}
+
+.container {
+    flex: 1;                               /* Faz o conteúdo ocupar a altura restante */
+    width: 100%;
+    max-width: 900px;                      /* Largura máxima do site */
+    margin: 0 auto;                        /* Centraliza */
+    padding: 2rem;
+}
+
+a {
+    color: var(--accent-color);            /* Cor padrão dos links */
+    text-decoration: none;
+    transition: color 0.3s ease;           /* Animação suave */
+}
+
+a:hover {
+    text-decoration: underline;            /* Sublinha ao passar mouse */
+}
+
+/* === ANIMAÇÕES GLOBAIS === */
+@keyframes text-glow {                     /* Animação de brilho do título */
+    0%, 100% {
+        text-shadow: 0 0 5px var(--accent-color),
+                     0 0 10px var(--accent-color),
+                     0 0 15px var(--accent-color);
+    }
+    50% {
+        text-shadow: 0 0 10px var(--accent-color-darker),
+                     0 0 20px var(--accent-color-darker),
+                     0 0 30px var(--accent-color-darker);
+    }
+}
+
+@keyframes flipInVertical {                /* Animação de entrada girando */
+    from {
+        transform: rotateX(90deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotateX(0deg);
+        opacity: 1;
+    }
+}
+
+/* === CABEÇALHO === */
+header {
+    text-align: center;                    /* Centraliza o título */
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    font-size: 3rem;                       /* Tamanho grande */
+    font-weight: 700;
+    color: var(--text-color);
+    animation: text-glow 4s ease-in-out infinite; /* Aplica brilho */
+}
+
+/* === CONTAINER DE BUSCA === */
+.search-container {
+    display: flex;                         /* Input + botão lado a lado */
+    margin-bottom: 3rem;
+    border-radius: var(--border-radius);
+    overflow: hidden;                      /* Esconde bordas internas */
+    box-shadow: 0 4px 20px var(--shadow-color);
+    border: 1px solid var(--primary-color);
+}
+
+#campo-busca {
+    flex-grow: 1;                          /* Input ocupa o máximo de espaço */
+    border: none;
+    padding: 1rem 1.2rem;
+    font-size: 1.1rem;
+    background-color: var(--card-bg);      /* Fundo do input */
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+#campo-busca:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--accent-color); /* Borda interna ao clicar */
+}
+
+#campo-busca::placeholder {
+    color: var(--primary-color);           /* Placeholder mais apagado */
+}
+
+#botao-busca {
+    border: none;
+    padding: 0 2rem;
+    background: linear-gradient(45deg, var(--accent-color), var(--accent-color-darker)); /* Degradê */
+    background-size: 200% 100%;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-position 0.4s ease;
+}
+
+#botao-busca:hover {
+    background-position: 100% 0;           /* Move o degradê ao passar o mouse */
+}
+
+/* === CARDS === */
+.card-container {
+    display: grid;                         /* Cards em grade */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsivo */
+    gap: 2rem;
+    perspective: 1000px;                   /* Habilita 3D */
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 1rem 1.5rem 1.5rem; /* Ajusta o padding para acomodar o ícone */
+    box-shadow: 0 4px 25px var(--shadow-color);
+    display: flex;
+    flex-direction: column;
+    animation: flipInVertical 0.6s ease-out forwards; /* Anima entrada */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: rotateY(15deg) scale(1.05); /* Efeito 3D no hover */
+    box-shadow: 0 10px 40px var(--shadow-color);
+    border-color: var(--accent-color);
+}
+
+.card-icon {
+    height: 40px; /* Altura fixa para o ícone */
+    object-fit: contain; /* Garante que o ícone não se distorça */
+    margin-bottom: 1rem; /* Espaço entre o ícone e o título */
+    align-self: center; /* Centraliza o ícone */
+}
+
+.card h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+    text-align: center; /* Centraliza o título */
+}
+
+.card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.card p:first-of-type {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.card a {
+    font-weight: 700;
+}
+
+/* === RODAPÉ === */
+.footer {
+    width: 100%;
+    background-color: var(--card-bg);
+    padding: 1.5rem 0;
+    margin-top: auto;                      /* Empurra o footer para baixo */
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+.footer-links a {
+    color: var(--text-color);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+/* === RESPONSIVIDADE === */
+@media (max-width: 768px) {                /* Ajustes para telas menores */
+    .container {
+        padding: 1.5rem;
+    }
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    .search-container {
+        flex-direction: column;            /* Input e botão ficam um embaixo do outro */
+    }
+
+    #botao-busca {
+        padding: 1rem;
+    }
+
+    .card:hover {
+        transform: none;                   /* Remove efeito 3D em celular */
+        box-shadow: 0 8px 25px var(--shadow-color);
+    }
+}
+
+/* === ANIMAÇÃO DE FUNDO === */
+#tsparticles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Joga a animação para o fundo de tudo */
+}
